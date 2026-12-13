@@ -39,3 +39,9 @@ as WebVTT cues:
 ```text
 00:00:01.840 --> 00:00:08.960
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Commercial use, modification, redistribution, and bundling with other tools are permitted, provided the copyright and license notices are retained with copies or substantial portions of the software.
+
+Third-party components and content remain subject to their respective licenses.
